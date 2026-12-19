@@ -1,7 +1,7 @@
 # MAGEBLADE 3D
 
 *Steel feeds the storm.* A 3D Unity 6 (URP) remake of the HTML5 arena action-roguelite in
-`D:\RandomCodingStuff\MageBladeTest`. Sword strikes build mana, spells spend it.
+an earlier HTML5 prototype. Sword strikes build mana, spells spend it.
 
 ## Play
 
@@ -110,6 +110,6 @@ came from are in `SourceArt/` (outside `Resources`, so they don't ship); rerun
   FluidR3 © 2000–2002 Frank Wen; FluidR3Mono © 2014–17 Michael Cowgill; MuseScore_General adaptation © 2018–19
   S. Christian Collins; Temple Blocks © 2002 Ethan Winer; Drumline Cymbals © 2016 Michael Schorsch.
   To change the music, edit `compose.py` and run `python Tools/Music/compose.py` (needs `mido`, `numpy`,
-  `scipy`, `ffmpeg`, plus FluidSynth and the soundfont in `D:\Unity\Builds\MusicTools`). Loops are rendered
+  `scipy`, `ffmpeg`, plus FluidSynth and the MuseScore_General soundfont). Loops are rendered
   three passes deep and crossfaded at the seam so they repeat without a click.
 - **Fonts** (`Resources/Fonts`): Cinzel and Rajdhani, SIL Open Font License (license files included).
